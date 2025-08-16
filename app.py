@@ -7,8 +7,6 @@ import sqlite3
 
 import google.generativeai as genai
 
-# /Users/akashagarwal/.pyenv/versions/gen-ai/bin/streamlit run app.py
-
 genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
 
 def get_gemini_response(question,prompt):
